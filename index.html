@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    
+    <form action="https://design-web.onrender.com/submit" method="post">
+        <div id="mon-div" class="flex-container">
+            <label class="big">Formulaire de contact</label>
+            <label for="nom-text">Nom</label>
+            <input name="nom-text" type="text" id="nom-text" />
+
+            <label for="nom-email">email</label>
+            <input name="nom-email" type="email" id="nom-email" />
+                
+            <label for="sujets">Choisissez votre sujet :</label>
+            <select id="sujets" name="sujets">
+            <option value="Animals">Animals</option>
+            <option value="Humains">Humains</option>
+            <option value="Extra-terrestes">Extra-terrestes</option>
+            </select>
+
+            <label for="monTexte">Votre texte :</label>
+            <textarea name="monTexte" cols="30" rows="10"></textarea>
+
+            <button id="mon-bouton" type="submit">Envoyer</button>
+        </div>
+    </form>
+
+    <script src="./javascript/script.js"></script>
+</body>
+</html>

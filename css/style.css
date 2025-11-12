@@ -1,0 +1,35 @@
+.flex-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    gap: 20px;
+    border: 2px solid #000;
+    background-image: url(../img/jackytranquil.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 100% 100%;
+}
+.big{
+    font-size: 2em;
+    font-weight: bold;
+}
+
+input:focus {
+    border: ;
+ border: 5px solid red;
+}
+
+textarea:focus {
+  border: 5px solid red;
+}
+
+select:focus {
+  border: 5px solid red;
+}
+button{
+    background-image: url(../img/image.png);
+    border: 18px solid black;
+    box-shadow: #000 4px 4px 0 0;
+}
